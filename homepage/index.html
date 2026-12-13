@@ -105,7 +105,10 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 
 /* ---------- 页脚 ---------- */
 footer{border-top:1px solid var(--rule);margin-top:8px}
-footer .wrap{padding:26px 28px 40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+footer .wrap{padding:26px 28px 40px;display:flex;justify-content:space-between;align-items:baseline;gap:14px 24px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.foot-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px}
+.beian a{font-family:var(--mono);font-size:13.5px;color:var(--body)}
+.beian a:hover{color:var(--blue)}
 
 @media (max-width:719px){
   .toplinks .hide-sm{display:none}
@@ -222,16 +225,17 @@ footer .wrap{padding:26px 28px 40px;display:flex;justify-content:space-between;g
 
 <footer>
   <div class="wrap">
-    <span>© 2026 gtlish.com · 个人非经营性网站</span>
+    <div class="foot-meta">
+      <span>© 2026 gtlish.com · 个人非经营性网站</span>
+      <span class="beian"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">皖ICP备2026046831号-1</a></span>
+      <!-- 公安联网备案审核通过后，把下面这行取消注释，并替换成实际的公网安备编号（链接里的 code 参数同步替换） -->
+      <!--
+      <span class="beian"><a href="https://beian.mps.gov.cn/#/query/webSearch?code=34010000000000" target="_blank" rel="noopener noreferrer">皖公网安备34010000000000号</a></span>
+      -->
+    </div>
     <a href="#top">回到顶部 ↑</a>
   </div>
 </footer>
-
-<!--
-  备案通过后，把下面这行换成备案号并取消注释，放在页脚里：
-  <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">苏ICP备XXXXXXXX号-1</a>
-  换成你自己省市对应的备案号，链接地址保持 https://beian.miit.gov.cn/ 不变。
--->
 
 <script>
 // 复制邮箱
